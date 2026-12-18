@@ -27,3 +27,5 @@ result(a, b)
 
 
 ## Result
+Thus, To write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator is done.
+
